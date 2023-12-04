@@ -1,3 +1,4 @@
 # Diagrama de Entidades e Relacionamentos - Sistema de Gerenciamento de Refeições do IFRN
 
-![Diagrama de Entidades e Relacionamentos](https://www.mediafire.com/file/cuh2z29t168mbl3/entidadeerelacionamentos.png/file)
+
+![seila](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/1ea2e2e3-f6a7-4267-b1eb-10974b938719)
