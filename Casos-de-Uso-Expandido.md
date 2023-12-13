@@ -191,3 +191,31 @@ O usuário deve realizar o login no sistema.
 
 **Tratamento de Exceções:**
 O cozinheiro poderá selecionar uma refeição de cada tipo para o dia, ou seja, uma para o almoço e outra para o jantar.
+
+### Caso de Uso: Conferir Solicitações de Refeição.
+
+**Descrição:**
+O aluno, após realizar solicitações de refeições, deseja conferir o status e detalhes das suas solicitações.
+
+**Ator Primário:**
+Aluno
+
+**Atores Secundários:**
+Coordenador
+
+**Precondições:**
+O aluno deve estar logado no sistema.
+
+**Fluxo Principal:**
+1. O aluno acessa a página de solicitações no sistema.
+2. Visualiza a lista de suas solicitações anteriores.
+3. Cada solicitação exibe informações detalhadas, como data, tipo de refeição solicitada e status atual.
+4. Pode ver se a solicitação foi aprovada, rejeitada ou está pendente de avaliação pelo coordenador.
+5. Tem a opção de cancelar solicitações pendentes.
+
+**Fluxo Alternativo (Nenhuma Solicitação):**
+- Se não houver solicitações anteriores, uma mensagem informando a ausência de solicitações é exibida.
+
+**Tratamento de Exceções:**
+- Caso ocorra algum erro ao tentar visualizar as solicitações, uma mensagem de erro é exibida.
+
