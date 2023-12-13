@@ -29,16 +29,16 @@ Ao tentar realizar um número maior que o permitido, apresentará um erro.
 
 ---
 
-### Caso de Uso: Manter o cozinheiro.
+### Caso de Uso: Manter o aluno.
 
 **Descrição:**
-O Coordenador manterá o cadastro do cozinheiro, ou seja, será responsável pela gestão e controle dos mesmos.
+O Coordenador manterá o cadastro do aluno, ou seja, será responsável pela gestão e controle dos mesmos.
 
 **Ator Primário:**
 Coordenador
 
 **Atores Secundários:**
-Cozinheiro
+aluno
 
 **Precondições:**
 O coordenador necessita estar logado no sistema através do SUAP.
