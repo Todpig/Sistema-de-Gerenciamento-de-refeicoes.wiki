@@ -2,6 +2,10 @@
 
 Seja bem-vindo ao Sistema de Gerenciamento de Refeições, a solução moderna para facilitar o controle e a solicitação de refeições. Nosso sistema oferece uma experiência intuitiva e eficiente, proporcionando aos usuários a praticidade de gerenciar suas refeições de maneira simples e rápida.
 
+---
+
+![Página Inicial - Sistema de Gerenciamento de Refeições](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/820d6c87-5d2c-46a4-b3c3-13b7fe4b3790)
+
 ## Destaques do Sistema:
 
 - **Solicitação de Refeições:**
@@ -23,7 +27,5 @@ Seja bem-vindo ao Sistema de Gerenciamento de Refeições, a solução moderna p
 
 4. **Confirme e Acompanhe:**
    - Confirme sua solicitação e acompanhe o status da mesma.
-
-![Página Inicial - Sistema de Gerenciamento de Refeições](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/820d6c87-5d2c-46a4-b3c3-13b7fe4b3790)
 
 Para dúvidas ou suporte, entre em contato conosco.
