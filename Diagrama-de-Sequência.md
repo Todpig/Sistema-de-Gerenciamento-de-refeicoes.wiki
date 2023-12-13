@@ -29,3 +29,7 @@
 ### Solicitar Refeição
 
 ![solicitar refeição](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/8515fecc-2a13-43f7-b268-9b090e976527)
+
+### Minhas solicitações
+
+![minhas solicitações](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/ab81be77-5578-4fd9-9d10-4a2622c19b50)
