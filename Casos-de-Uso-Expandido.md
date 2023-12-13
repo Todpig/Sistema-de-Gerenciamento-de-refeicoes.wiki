@@ -53,7 +53,7 @@ O coordenador terá total acesso ao sistema (mas não terá o título de super u
 
 ---
 
-### Caso de Uso: Avaliar refeição
+### Caso de Uso: Avaliar solicitação
 
 **Descrição:**
 O coordenador necessita estar logado ao sistema para avaliar as refeições solicitadas.
