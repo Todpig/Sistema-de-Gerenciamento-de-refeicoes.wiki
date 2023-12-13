@@ -192,6 +192,8 @@ O usuário deve realizar o login no sistema.
 **Tratamento de Exceções:**
 O cozinheiro poderá selecionar uma refeição de cada tipo para o dia, ou seja, uma para o almoço e outra para o jantar.
 
+---
+
 ### Caso de Uso: Conferir Solicitações de Refeição.
 
 **Descrição:**
