@@ -18,7 +18,7 @@ O diagrama mostra o fluxo de interações para a escolha do prato do dia no sist
 
 Neste diagrama, é ilustrado o processo de análise de uma solicitação de refeição no sistema. Inicia com a solicitação de análise pelo aluno, seguida pela analise das opções por parte do coordenador.
 
-![Analisar Refeição](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/2aa5b156-e012-49f9-bea0-ac8c53107991)
+![Captura de tela 2023-12-14 172508](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/88107734-8d6f-42c9-bd46-5237df55c89b)
 
 ---
 
@@ -26,7 +26,8 @@ Neste diagrama, é ilustrado o processo de análise de uma solicitação de refe
 
 O diagrama representa a interação do usuário ao conferir o cardápio do dia.
 
-![Conferir Cardápio do Dia](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/2e4117a9-0bb3-45fe-94db-c2a476ed8108)
+
+![Captura de tela 2023-12-14 171610](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/4924adf2-902e-4a1a-a006-6bd23aec53e7)
 
 ---
 
@@ -34,7 +35,7 @@ O diagrama representa a interação do usuário ao conferir o cardápio do dia.
 
 Este diagrama de sequência descreve o processo de solicitação de refeição no sistema. O usuário inicia a solicitação, o sistema valida os dados e confirma a solicitação.
 
-![Solicitar Refeição](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/8515fecc-2a13-43f7-b268-9b090e976527)
+![Captura de tela 2023-12-14 170909](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/e16de0b6-9c9e-4f80-ac70-b52d24422f6a)
 
 ---
 
@@ -42,4 +43,5 @@ Este diagrama de sequência descreve o processo de solicitação de refeição n
 
 O diagrama ilustra o processo de visualização das solicitações feitas pelo usuário. Inicia com a solicitação de visualização, seguida pela obtenção dos dados das solicitações e a apresentação ao usuário.
 
-![Minhas Solicitações](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/ab81be77-5578-4fd9-9d10-4a2622c19b50)
+![Captura de tela 2023-12-14 171355](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/2737cbd2-4fed-4277-9c20-446d7beecbf4)
+
