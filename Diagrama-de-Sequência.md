@@ -2,7 +2,7 @@
 
 Este diagrama de sequência representa o processo de cadastro de uma refeição no sistema. Inicia com a interação do Cozinheiro, passando pela requisição de dados da refeição até a confirmação do cadastro.
 
-![Cadastrar Refeição](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/348dc29a-f406-42ba-ae69-65fc829ac1a7)
+![Captura de tela 2023-12-14 172938](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/a696ae2b-11fd-4474-8081-93e79473fe0f)
 
 ---
 
@@ -10,7 +10,7 @@ Este diagrama de sequência representa o processo de cadastro de uma refeição 
 
 O diagrama mostra o fluxo de interações para a escolha do prato do dia no sistema. O cozinheiro inicia a ação, o sistema apresenta as opções disponíveis e o usuário faz a escolha, finalizando o processo.
 
-![Escolher Prato do Dia](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/d388b251-4eb4-4340-9bf6-1fb66490cecf)
+![Captura de tela 2023-12-14 173330](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/f34e35b4-6c4d-4b15-81c1-a0e6628e77a9)
 
 ---
 
