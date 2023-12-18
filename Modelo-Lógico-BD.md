@@ -1,3 +1,4 @@
 # Abaixo está a representação do modelo lógico do banco de dados desse sistema!
 
-![modelo_logico drawio](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/0b550a5c-ad53-42e3-b54b-ba48ea69f03a)
+![moddeloLogico](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/c0b6eff4-eff3-42b4-bf58-6a1e0a36f564)
+
