@@ -72,6 +72,7 @@ O coordenador deve estar logado no sistema.
 2. Ao acessar, ele vai à página de solicitações.
 3. Ao acessar a página, ele vai ver os alunos solicitantes e suas justificativas.
 4. Avaliando individualmente, podendo aprovar ou rejeitar as solicitações.
+5. É enviado um email para o aluno contendo as informações sobre a avaliação. 
 
 **Fluxo Alternativo (Erro de Login)**
 - Retorna para a página Home.
