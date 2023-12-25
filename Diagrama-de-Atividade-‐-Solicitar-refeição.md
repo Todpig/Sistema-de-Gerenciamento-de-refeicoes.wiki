@@ -4,7 +4,7 @@
 
 Nesta seção, apresentamos o diagrama de atividade relacionado à solicitação de refeições no Sistema de Gerenciamento de Refeições. O diagrama descreve o fluxo de atividades envolvidas quando um usuário solicita uma refeição por meio do sistema.
 
-![diagrama de atividade](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/19822b6f-a697-45d0-b475-3b61be6be132)
+![Captura de tela 2023-12-25 170404](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/9fcf0aee-8f64-43dd-a829-b7ec4a00d0a6)
 
 Descrição breve do processo:
 
