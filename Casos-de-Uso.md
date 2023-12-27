@@ -1,8 +1,9 @@
 # Casos de Uso - Sistema de Gerenciamento de Refeições
 
-![Captura de tela 2023-12-25 165856](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/fbf71380-4853-4dd1-a8af-6cc38246ac1f)
+![Captura de tela 2023-12-27 135827](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/7a30259c-f1ae-4dae-893a-55edc2c09a80)
 
-Descrição: Este caso de uso representa o processo de autenticação dos usuários por meio do SUAP, garantindo o acesso ao Sistema de Gerenciamento de Refeições.
+Descrição:
+ Este caso de uso representa o processo de autenticação dos usuários por meio do SUAP, garantindo o acesso ao Sistema de Gerenciamento de Refeições.
 
 ## Caso de Uso 1: Autenticação do Usuário (SUAP)
 
