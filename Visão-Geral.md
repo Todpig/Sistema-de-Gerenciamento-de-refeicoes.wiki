@@ -14,5 +14,7 @@ Os cozinheiros, conforme mencionado, serão responsáveis pelo cadastro de prato
 
 ## 3. Arquitetura geral do sistema
 
+### lanele.vitorrafael.com.br
+
 ![Diagrama em branco](https://github.com/Todpig/Sistema-de-Gerenciamento-de-refeicoes/assets/105653717/fdc09f4e-7c8c-4585-97de-fdb8d7578879)
 
